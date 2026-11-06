@@ -1,1 +1,16 @@
-aW1wb3J0IHsgZGVmaW5lQ29uZmlnIH0gZnJvbSAndml0ZSc7CmltcG9ydCByZWFjdCBmcm9tICdAdml0ZWpzL3BsdWdpbi1yZWFjdCc7CmltcG9ydCB0YWlsd2luZGNzcyBmcm9tICdAdGFpbHdpbmRjc3Mvdml0ZSc7CmltcG9ydCB7IHJlc29sdmUgfSBmcm9tICdub2RlOnBhdGgnOwoKZXhwb3J0IGRlZmF1bHQgZGVmaW5lQ29uZmlnKHsKICBwbHVnaW5zOiBbcmVhY3QoKSwgdGFpbHdpbmRjc3MoKV0sCiAgYnVpbGQ6IHsKICAgIHJvbGx1cE9wdGlvbnM6IHsKICAgICAgaW5wdXQ6IHsKICAgICAgICBwb3B1cDogcmVzb2x2ZShwcm9jZXNzLmN3ZCgpLCAncG9wdXAuaHRtbCcpLAogICAgICAgIGRhc2hib2FyZDogcmVzb2x2ZShwcm9jZXNzLmN3ZCgpLCAnZGFzaGJvYXJkLmh0bWwnKSwKICAgICAgfSwKICAgIH0sCiAgfSwKfSk7Cg==
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+import tailwindcss from '@tailwindcss/vite';
+import { resolve } from 'node:path';
+
+export default defineConfig({
+  plugins: [react(), tailwindcss()],
+  build: {
+    rollupOptions: {
+      input: {
+        popup: resolve(process.cwd(), 'popup.html'),
+        dashboard: resolve(process.cwd(), 'dashboard.html'),
+      },
+    },
+  },
+});

@@ -1,1 +1,9 @@
-aW1wb3J0IHR5cGUgeyBldmVudFdpdGhUaW1lIH0gZnJvbSAncnJ3ZWInOwppbXBvcnQgeyBpc1JlY29yZGVkRXJyb3IgfSBmcm9tICcuL2Vycm9ycyc7CmV4cG9ydCBpbnRlcmZhY2UgQ29ycmVsYXRlZEVycm9yIHsgZXZlbnQ6IGV2ZW50V2l0aFRpbWU7IG5lYXJieTogZXZlbnRXaXRoVGltZVtdOyB9CmV4cG9ydCBmdW5jdGlvbiBjb3JyZWxhdGVFcnJvcnMoZXZlbnRzOiBldmVudFdpdGhUaW1lW10sIHJhZGl1c01zID0gMTBfMDAwKTogQ29ycmVsYXRlZEVycm9yW10gewogIHJldHVybiBldmVudHMuZmlsdGVyKGlzUmVjb3JkZWRFcnJvcikubWFwKChldmVudCkgPT4gKHsKICAgIGV2ZW50LAogICAgbmVhcmJ5OiBldmVudHMuZmlsdGVyKChjYW5kaWRhdGUpID0+IGNhbmRpZGF0ZSAhPT0gZXZlbnQgJiYgY2FuZGlkYXRlLnRpbWVzdGFtcCA8PSBldmVudC50aW1lc3RhbXAgJiYgZXZlbnQudGltZXN0YW1wIC0gY2FuZGlkYXRlLnRpbWVzdGFtcCA8PSByYWRpdXNNcykuc2xpY2UoLTUpLAogIH0pKTsKfQo=
+import type { eventWithTime } from 'rrweb';
+import { isRecordedError } from './errors';
+export interface CorrelatedError { event: eventWithTime; nearby: eventWithTime[]; }
+export function correlateErrors(events: eventWithTime[], radiusMs = 10_000): CorrelatedError[] {
+  return events.filter(isRecordedError).map((event) => ({
+    event,
+    nearby: events.filter((candidate) => candidate !== event && candidate.timestamp <= event.timestamp && event.timestamp - candidate.timestamp <= radiusMs).slice(-5),
+  }));
+}

@@ -1,1 +1,7 @@
-aW1wb3J0IHsgZGVmaW5lQ29uZmlnIH0gZnJvbSAndml0ZSc7CmltcG9ydCB7IGZpbGVVUkxUb1BhdGggfSBmcm9tICdub2RlOnVybCc7CmNvbnN0IHJvb3QgPSBmaWxlVVJMVG9QYXRoKG5ldyBVUkwoJy4nLCBpbXBvcnQubWV0YS51cmwpKTsKZXhwb3J0IGRlZmF1bHQgZGVmaW5lQ29uZmlnKHsKICBjb25maWdGaWxlOiBmYWxzZSwgcm9vdCwgcHVibGljRGlyOiBmYWxzZSwKICBidWlsZDogeyBvdXREaXI6ICdkaXN0JywgZW1wdHlPdXREaXI6IGZhbHNlLCBsaWI6IHsgZW50cnk6ICdzcmMvYmFja2dyb3VuZC9zZXJ2aWNlLXdvcmtlci50cycsIGZvcm1hdHM6IFsnZXMnXSwgZmlsZU5hbWU6ICgpID0+ICdzcmMvYmFja2dyb3VuZC9zZXJ2aWNlLXdvcmtlci5qcycgfSwgcm9sbHVwT3B0aW9uczogeyBvdXRwdXQ6IHsgaW5saW5lRHluYW1pY0ltcG9ydHM6IHRydWUgfSB9IH0sCn0pOwo=
+import { defineConfig } from 'vite';
+import { fileURLToPath } from 'node:url';
+const root = fileURLToPath(new URL('.', import.meta.url));
+export default defineConfig({
+  configFile: false, root, publicDir: false,
+  build: { outDir: 'dist', emptyOutDir: false, lib: { entry: 'src/background/service-worker.ts', formats: ['es'], fileName: () => 'src/background/service-worker.js' }, rollupOptions: { output: { inlineDynamicImports: true } } },
+});

@@ -1,1 +1,13 @@
-ewogICJtYW5pZmVzdF92ZXJzaW9uIjogMywKICAibmFtZSI6ICJSZXBsYXlSb29tIOKAlCBTZXNzaW9uIGRlYnVnZ2VyIiwKICAidmVyc2lvbiI6ICIwLjEuMCIsCiAgImRlc2NyaXB0aW9uIjogIlJlY29yZCwgcmVwbGF5LCBhbmQgaW52ZXN0aWdhdGUgYnJvd3NlciBzZXNzaW9ucyBsb2NhbGx5LiIsCiAgInBlcm1pc3Npb25zIjogWyJhY3RpdmVUYWIiLCAic2NyaXB0aW5nIiwgInN0b3JhZ2UiLCAidGFicyJdLAogICJhY3Rpb24iOiB7ICJkZWZhdWx0X3BvcHVwIjogInBvcHVwLmh0bWwiLCAiZGVmYXVsdF90aXRsZSI6ICJSZXBsYXlSb29tIiB9LAogICJiYWNrZ3JvdW5kIjogeyAic2VydmljZV93b3JrZXIiOiAic3JjL2JhY2tncm91bmQvc2VydmljZS13b3JrZXIuanMiLCAidHlwZSI6ICJtb2R1bGUiIH0sCiAgIm9wdGlvbnNfcGFnZSI6ICJkYXNoYm9hcmQuaHRtbCIsCiAgImNvbW1hbmRzIjoge30sCiAgImNvbnRlbnRfc2NyaXB0cyI6IFtdLAogICJtaW5pbXVtX2Nocm9tZV92ZXJzaW9uIjogIjExNiIKfQo=
+{
+  "manifest_version": 3,
+  "name": "ReplayRoom — Session debugger",
+  "version": "0.1.0",
+  "description": "Record, replay, and investigate browser sessions locally.",
+  "permissions": ["activeTab", "scripting", "storage", "tabs"],
+  "action": { "default_popup": "popup.html", "default_title": "ReplayRoom" },
+  "background": { "service_worker": "src/background/service-worker.js", "type": "module" },
+  "options_page": "dashboard.html",
+  "commands": {},
+  "content_scripts": [],
+  "minimum_chrome_version": "116"
+}

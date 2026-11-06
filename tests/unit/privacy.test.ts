@@ -1,1 +1,14 @@
-Ly8gQHZpdGVzdC1lbnZpcm9ubWVudCBqc2RvbQppbXBvcnQgeyBkZXNjcmliZSwgZXhwZWN0LCBpdCB9IGZyb20gJ3ZpdGVzdCc7CmltcG9ydCB7IGlzU2Vuc2l0aXZlRWxlbWVudCwgUFJJVkFDWV9PUFRJT05TIH0gZnJvbSAnLi4vLi4vc3JjL3JlY29yZGluZy9wcml2YWN5JzsKCmRlc2NyaWJlKCdyZWNvcmRpbmcgcHJpdmFjeSBmaWx0ZXJzJywgKCkgPT4gewogIGl0KCdtYXNrcyBpbnB1dHMgYW5kIHJlY29nbml6ZXMgaGlnaC1yaXNrIGFuZCBleHBsaWNpdGx5IHByaXZhdGUgZmllbGRzJywgKCkgPT4gewogICAgZG9jdW1lbnQuYm9keS5pbm5lckhUTUwgPSAnPGlucHV0IHR5cGU9InBhc3N3b3JkIj48aW5wdXQgYXV0b2NvbXBsZXRlPSJjYy1udW1iZXIiPjxkaXYgZGF0YS1wcml2YXRlPjxzcGFuPmhpZGRlbjwvc3Bhbj48L2Rpdj48dGV4dGFyZWE+PC90ZXh0YXJlYT4nOwogICAgZXhwZWN0KFBSSVZBQ1lfT1BUSU9OUy5tYXNrQWxsSW5wdXRzKS50b0JlKHRydWUpOwogICAgZXhwZWN0KGlzU2Vuc2l0aXZlRWxlbWVudChkb2N1bWVudC5xdWVyeVNlbGVjdG9yKCdpbnB1dFt0eXBlPXBhc3N3b3JkXScpISkpLnRvQmUodHJ1ZSk7CiAgICBleHBlY3QoaXNTZW5zaXRpdmVFbGVtZW50KGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoJ2lucHV0W2F1dG9jb21wbGV0ZV0nKSEpKS50b0JlKHRydWUpOwogICAgZXhwZWN0KGlzU2Vuc2l0aXZlRWxlbWVudChkb2N1bWVudC5xdWVyeVNlbGVjdG9yKCdbZGF0YS1wcml2YXRlXSBzcGFuJykhKSkudG9CZSh0cnVlKTsKICAgIGV4cGVjdChpc1NlbnNpdGl2ZUVsZW1lbnQoZG9jdW1lbnQucXVlcnlTZWxlY3RvcigndGV4dGFyZWEnKSEpKS50b0JlKHRydWUpOwogIH0pOwp9KTsK
+// @vitest-environment jsdom
+import { describe, expect, it } from 'vitest';
+import { isSensitiveElement, PRIVACY_OPTIONS } from '../../src/recording/privacy';
+
+describe('recording privacy filters', () => {
+  it('masks inputs and recognizes high-risk and explicitly private fields', () => {
+    document.body.innerHTML = '<input type="password"><input autocomplete="cc-number"><div data-private><span>hidden</span></div><textarea></textarea>';
+    expect(PRIVACY_OPTIONS.maskAllInputs).toBe(true);
+    expect(isSensitiveElement(document.querySelector('input[type=password]')!)).toBe(true);
+    expect(isSensitiveElement(document.querySelector('input[autocomplete]')!)).toBe(true);
+    expect(isSensitiveElement(document.querySelector('[data-private] span')!)).toBe(true);
+    expect(isSensitiveElement(document.querySelector('textarea')!)).toBe(true);
+  });
+});

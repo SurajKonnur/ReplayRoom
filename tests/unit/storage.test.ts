@@ -1,1 +1,30 @@
-Ly8gQHZpdGVzdC1lbnZpcm9ubWVudCBqc2RvbQppbXBvcnQgJ2Zha2UtaW5kZXhlZGRiL2F1dG8nOwppbXBvcnQgeyBhZnRlckVhY2gsIGRlc2NyaWJlLCBleHBlY3QsIGl0IH0gZnJvbSAndml0ZXN0JzsKaW1wb3J0IHsgYXBwZW5kRXZlbnRzLCBjcmVhdGVTZXNzaW9uLCBkZWxldGVTZXNzaW9uLCBmaW5pc2hTZXNzaW9uLCBnZXRTZXNzaW9uLCBsaXN0U2Vzc2lvbnMsIHVwZGF0ZVNlc3Npb25VcmwgfSBmcm9tICcuLi8uLi9zcmMvc3RvcmFnZS9kYXRhYmFzZSc7CmltcG9ydCB0eXBlIHsgU2Vzc2lvblJlY29yZCwgU3RvcmVkRXZlbnQgfSBmcm9tICcuLi8uLi9zcmMvc2hhcmVkL3R5cGVzJzsKaW1wb3J0IHR5cGUgeyBldmVudFdpdGhUaW1lIH0gZnJvbSAncnJ3ZWInOwoKY29uc3Qgc2Vzc2lvbjogU2Vzc2lvblJlY29yZCA9IHsgaWQ6ICd0ZXN0LXNlc3Npb24nLCB0YWJJZDogMSwgc3RhcnRlZEF0OiAxMDAwLCBvcmlnaW46ICdodHRwczovL2RlbW8udGVzdCcsIHVybDogJ2h0dHBzOi8vZGVtby50ZXN0L2Zvcm0nLCBzdGF0dXM6ICdyZWNvcmRpbmcnLCBldmVudENvdW50OiAwLCBlcnJvckNvdW50OiAwLCB2ZXJzaW9uOiAnMC4xLjAnIH07CmFzeW5jIGZ1bmN0aW9uIGNsZWFyRGF0YWJhc2UoKTogUHJvbWlzZTx2b2lkPiB7CiAgYXdhaXQgbmV3IFByb21pc2U8dm9pZD4oKHJlc29sdmUsIHJlamVjdCkgPT4geyBjb25zdCByZXF1ZXN0ID0gaW5kZXhlZERCLmRlbGV0ZURhdGFiYXNlKCdyZXBsYXlyb29tLWxvY2FsJyk7IHJlcXVlc3Qub25zdWNjZXNzID0gKCkgPT4gcmVzb2x2ZSgpOyByZXF1ZXN0Lm9uZXJyb3IgPSAoKSA9PiByZWplY3QocmVxdWVzdC5lcnJvcik7IHJlcXVlc3Qub25ibG9ja2VkID0gKCkgPT4gcmVqZWN0KG5ldyBFcnJvcignRGF0YWJhc2UgZGVsZXRpb24gd2FzIGJsb2NrZWQuJykpOyB9KTsKfQphZnRlckVhY2goY2xlYXJEYXRhYmFzZSk7CgpkZXNjcmliZSgnbG9jYWwgc2Vzc2lvbiBwZXJzaXN0ZW5jZScsICgpID0+IHsKICBpdCgnY3JlYXRlcywgYmF0Y2hlcyBldmVudHMsIGNvbXBsZXRlcywgbGlzdHMsIGFuZCBkZWxldGVzIGEgc2Vzc2lvbicsIGFzeW5jICgpID0+IHsKICAgIGF3YWl0IGNyZWF0ZVNlc3Npb24oeyAuLi5zZXNzaW9uIH0pOwogICAgY29uc3Qgcm93OiBTdG9yZWRFdmVudCA9IHsgc2Vzc2lvbklkOiBzZXNzaW9uLmlkLCBpbmRleDogMCwgdGltZTogMTIwMCwgZXZlbnQ6IHsgdHlwZTogNSwgdGltZXN0YW1wOiAxMjAwLCBkYXRhOiB7IHRhZzogJ3JlcGxheXJvb206ZXJyb3InLCBwYXlsb2FkOiB7IG1lc3NhZ2U6ICdjb250cm9sbGVkIGVycm9yJyB9IH0gfSBhcyB1bmtub3duIGFzIGV2ZW50V2l0aFRpbWUgfTsKICAgIGF3YWl0IGFwcGVuZEV2ZW50cyhzZXNzaW9uLmlkLCBbcm93XSk7CiAgICBhd2FpdCB1cGRhdGVTZXNzaW9uVXJsKHNlc3Npb24uaWQsICdodHRwczovL2RlbW8udGVzdC9uZXh0Jyk7CiAgICBhd2FpdCBmaW5pc2hTZXNzaW9uKHNlc3Npb24uaWQpOwogICAgY29uc3QgbGlzdGVkID0gYXdhaXQgbGlzdFNlc3Npb25zKCk7CiAgICBleHBlY3QobGlzdGVkKS50b0hhdmVMZW5ndGgoMSk7CiAgICBleHBlY3QobGlzdGVkWzBdKS50b01hdGNoT2JqZWN0KHsgc3RhdHVzOiAnY29tcGxldGUnLCBldmVudENvdW50OiAxLCBlcnJvckNvdW50OiAxLCB1cmw6ICdodHRwczovL2RlbW8udGVzdC9uZXh0JyB9KTsKICAgIGNvbnN0IGRldGFpbCA9IGF3YWl0IGdldFNlc3Npb24oc2Vzc2lvbi5pZCk7CiAgICBleHBlY3QoZGV0YWlsLmV2ZW50cykudG9FcXVhbChbcm93XSk7CiAgICBhd2FpdCBkZWxldGVTZXNzaW9uKHNlc3Npb24uaWQpOwogICAgZXhwZWN0KGF3YWl0IGxpc3RTZXNzaW9ucygpKS50b0VxdWFsKFtdKTsKICAgIGV4cGVjdCgoYXdhaXQgZ2V0U2Vzc2lvbihzZXNzaW9uLmlkKSkuZXZlbnRzKS50b0VxdWFsKFtdKTsKICB9KTsKfSk7Cg==
+// @vitest-environment jsdom
+import 'fake-indexeddb/auto';
+import { afterEach, describe, expect, it } from 'vitest';
+import { appendEvents, createSession, deleteSession, finishSession, getSession, listSessions, updateSessionUrl } from '../../src/storage/database';
+import type { SessionRecord, StoredEvent } from '../../src/shared/types';
+import type { eventWithTime } from 'rrweb';
+
+const session: SessionRecord = { id: 'test-session', tabId: 1, startedAt: 1000, origin: 'https://demo.test', url: 'https://demo.test/form', status: 'recording', eventCount: 0, errorCount: 0, version: '0.1.0' };
+async function clearDatabase(): Promise<void> {
+  await new Promise<void>((resolve, reject) => { const request = indexedDB.deleteDatabase('replayroom-local'); request.onsuccess = () => resolve(); request.onerror = () => reject(request.error); request.onblocked = () => reject(new Error('Database deletion was blocked.')); });
+}
+afterEach(clearDatabase);
+
+describe('local session persistence', () => {
+  it('creates, batches events, completes, lists, and deletes a session', async () => {
+    await createSession({ ...session });
+    const row: StoredEvent = { sessionId: session.id, index: 0, time: 1200, event: { type: 5, timestamp: 1200, data: { tag: 'replayroom:error', payload: { message: 'controlled error' } } } as unknown as eventWithTime };
+    await appendEvents(session.id, [row]);
+    await updateSessionUrl(session.id, 'https://demo.test/next');
+    await finishSession(session.id);
+    const listed = await listSessions();
+    expect(listed).toHaveLength(1);
+    expect(listed[0]).toMatchObject({ status: 'complete', eventCount: 1, errorCount: 1, url: 'https://demo.test/next' });
+    const detail = await getSession(session.id);
+    expect(detail.events).toEqual([row]);
+    await deleteSession(session.id);
+    expect(await listSessions()).toEqual([]);
+    expect((await getSession(session.id)).events).toEqual([]);
+  });
+});

@@ -1,1 +1,5 @@
-bm9kZV9tb2R1bGVzLwpkaXN0Lwpjb3ZlcmFnZS8KKi50c2J1aWxkaW5mbwouRFNfU3RvcmUK
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.DS_Store

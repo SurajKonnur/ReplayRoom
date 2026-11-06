@@ -1,1 +1,33 @@
-aW1wb3J0IHR5cGUgeyBTZXNzaW9uUmVjb3JkLCBTdG9yZWRFdmVudCB9IGZyb20gJy4uL3NoYXJlZC90eXBlcyc7CmltcG9ydCB7IHNhbml0aXplUmVwbGF5RXZlbnRzIH0gZnJvbSAnLi9zYW5pdGl6ZS1yZXBsYXknOwoKLyoqIEEgcG9ydGFibGUsIG5vbi1leGVjdXRhYmxlIFJlcGxheVJvb20gcmVjb3JkaW5nLiBTaXRlIHNjcmlwdHMgYXJlIHJlbW92ZWQgYmVmb3JlIGV4cG9ydC4gKi8KZXhwb3J0IGZ1bmN0aW9uIGNyZWF0ZVNlc3Npb25FeHBvcnQoc2Vzc2lvbjogU2Vzc2lvblJlY29yZCwgZXZlbnRzOiBTdG9yZWRFdmVudFtdKSB7CiAgY29uc3QgcmVwbGF5RXZlbnRzID0gc2FuaXRpemVSZXBsYXlFdmVudHMoZXZlbnRzLm1hcCgoeyBldmVudCB9KSA9PiBldmVudCkpOwogIHJldHVybiB7CiAgICBmb3JtYXQ6ICdyZXBsYXlyb29tLXNlc3Npb24nLAogICAgc2NoZW1hVmVyc2lvbjogMSwKICAgIGV4cG9ydGVkQXQ6IG5ldyBEYXRlKCkudG9JU09TdHJpbmcoKSwKICAgIHByb2R1Y3Q6ICdSZXBsYXlSb29tJywKICAgIHByaXZhY3k6IHsKICAgICAgaW5wdXRzTWFza2VkQXRDYXB0dXJlOiB0cnVlLAogICAgICB3YXJuaW5nOiAnQ2FwdHVyZWQgcGFnZSB0ZXh0LCBVUkxzLCBhbmQgZXJyb3IgbWVzc2FnZXMgbWF5IGNvbnRhaW4gcHJpdmF0ZSBpbmZvcm1hdGlvbi4gUmV2aWV3IGJlZm9yZSBzaGFyaW5nLicsCiAgICB9LAogICAgc2Vzc2lvbjogewogICAgICBpZDogc2Vzc2lvbi5pZCwKICAgICAgc3RhcnRlZEF0OiBuZXcgRGF0ZShzZXNzaW9uLnN0YXJ0ZWRBdCkudG9JU09TdHJpbmcoKSwKICAgICAgZW5kZWRBdDogc2Vzc2lvbi5lbmRlZEF0ID8gbmV3IERhdGUoc2Vzc2lvbi5lbmRlZEF0KS50b0lTT1N0cmluZygpIDogbnVsbCwKICAgICAgb3JpZ2luOiBzZXNzaW9uLm9yaWdpbiwKICAgICAgc3RhdHVzOiBzZXNzaW9uLnN0YXR1cywKICAgICAgZXZlbnRDb3VudDogcmVwbGF5RXZlbnRzLmxlbmd0aCwKICAgICAgZXJyb3JDb3VudDogc2Vzc2lvbi5lcnJvckNvdW50LAogICAgICBkdXJhdGlvbk1zOiBNYXRoLm1heCgwLCAoc2Vzc2lvbi5lbmRlZEF0ID8/IHNlc3Npb24uc3RhcnRlZEF0KSAtIHNlc3Npb24uc3RhcnRlZEF0KSwKICAgICAgYXBwbGljYXRpb25WZXJzaW9uOiBzZXNzaW9uLnZlcnNpb24sCiAgICB9LAogICAgZXZlbnRzOiBldmVudHMubWFwKCh7IGluZGV4LCB0aW1lIH0sIHBvc2l0aW9uKSA9PiAoeyBpbmRleCwgdGltZSwgZXZlbnQ6IHJlcGxheUV2ZW50c1twb3NpdGlvbl0gfSkpLAogIH07Cn0KCmV4cG9ydCBmdW5jdGlvbiBjcmVhdGVCdWdSZXBvcnQoc2Vzc2lvbjogU2Vzc2lvblJlY29yZCwgZXZlbnRzOiBTdG9yZWRFdmVudFtdKSB7CiAgcmV0dXJuIHsgc2NoZW1hVmVyc2lvbjogMSwgZ2VuZXJhdGVkQXQ6IG5ldyBEYXRlKCkudG9JU09TdHJpbmcoKSwgcHJvZHVjdDogJ1JlcGxheVJvb20nLCBzZXNzaW9uOiB7IGlkOiBzZXNzaW9uLmlkLCBzdGFydGVkQXQ6IG5ldyBEYXRlKHNlc3Npb24uc3RhcnRlZEF0KS50b0lTT1N0cmluZygpLCBlbmRlZEF0OiBzZXNzaW9uLmVuZGVkQXQgPyBuZXcgRGF0ZShzZXNzaW9uLmVuZGVkQXQpLnRvSVNPU3RyaW5nKCkgOiBudWxsLCBvcmlnaW46IHNlc3Npb24ub3JpZ2luLCBldmVudENvdW50OiBzZXNzaW9uLmV2ZW50Q291bnQsIGVycm9yQ291bnQ6IHNlc3Npb24uZXJyb3JDb3VudCwgc3RhdHVzOiBzZXNzaW9uLnN0YXR1cyB9LCBlbnZpcm9ubWVudDogeyB1c2VyQWdlbnQ6IG5hdmlnYXRvci51c2VyQWdlbnQsIGxhbmd1YWdlOiBuYXZpZ2F0b3IubGFuZ3VhZ2UsIHBsYXRmb3JtOiBuYXZpZ2F0b3IucGxhdGZvcm0gfSwgZXZlbnRzOiBldmVudHMubWFwKCh7IGluZGV4LCB0aW1lLCBldmVudCB9KSA9PiAoeyBpbmRleCwgdGltZTogbmV3IERhdGUodGltZSkudG9JU09TdHJpbmcoKSwgdHlwZTogZXZlbnQudHlwZSwgZGF0YTogZXZlbnQuZGF0YSB9KSkgfTsKfQo=
+import type { SessionRecord, StoredEvent } from '../shared/types';
+import { sanitizeReplayEvents } from './sanitize-replay';
+
+/** A portable, non-executable ReplayRoom recording. Site scripts are removed before export. */
+export function createSessionExport(session: SessionRecord, events: StoredEvent[]) {
+  const replayEvents = sanitizeReplayEvents(events.map(({ event }) => event));
+  return {
+    format: 'replayroom-session',
+    schemaVersion: 1,
+    exportedAt: new Date().toISOString(),
+    product: 'ReplayRoom',
+    privacy: {
+      inputsMaskedAtCapture: true,
+      warning: 'Captured page text, URLs, and error messages may contain private information. Review before sharing.',
+    },
+    session: {
+      id: session.id,
+      startedAt: new Date(session.startedAt).toISOString(),
+      endedAt: session.endedAt ? new Date(session.endedAt).toISOString() : null,
+      origin: session.origin,
+      status: session.status,
+      eventCount: replayEvents.length,
+      errorCount: session.errorCount,
+      durationMs: Math.max(0, (session.endedAt ?? session.startedAt) - session.startedAt),
+      applicationVersion: session.version,
+    },
+    events: events.map(({ index, time }, position) => ({ index, time, event: replayEvents[position] })),
+  };
+}
+
+export function createBugReport(session: SessionRecord, events: StoredEvent[]) {
+  return { schemaVersion: 1, generatedAt: new Date().toISOString(), product: 'ReplayRoom', session: { id: session.id, startedAt: new Date(session.startedAt).toISOString(), endedAt: session.endedAt ? new Date(session.endedAt).toISOString() : null, origin: session.origin, eventCount: session.eventCount, errorCount: session.errorCount, status: session.status }, environment: { userAgent: navigator.userAgent, language: navigator.language, platform: navigator.platform }, events: events.map(({ index, time, event }) => ({ index, time: new Date(time).toISOString(), type: event.type, data: event.data })) };
+}

@@ -1,1 +1,62 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGV4cGVjdCwgaXQgfSBmcm9tICd2aXRlc3QnOwppbXBvcnQgdHlwZSB7IGV2ZW50V2l0aFRpbWUgfSBmcm9tICdycndlYic7CmltcG9ydCB7IGNvcnJlbGF0ZUVycm9ycyB9IGZyb20gJy4uLy4uL3NyYy9yZWNvcmRpbmcvY29ycmVsYXRpb24nOwppbXBvcnQgeyBjcmVhdGVCdWdSZXBvcnQsIGNyZWF0ZVNlc3Npb25FeHBvcnQgfSBmcm9tICcuLi8uLi9zcmMvcmVjb3JkaW5nL3JlcG9ydCc7CmltcG9ydCB7IGlzQXBwTWVzc2FnZSB9IGZyb20gJy4uLy4uL3NyYy9zaGFyZWQvbWVzc2FnaW5nJzsKaW1wb3J0IHsgc2FuaXRpemVSZXBsYXlFdmVudHMgfSBmcm9tICcuLi8uLi9zcmMvcmVjb3JkaW5nL3Nhbml0aXplLXJlcGxheSc7CmltcG9ydCB0eXBlIHsgU2Vzc2lvblJlY29yZCwgU3RvcmVkRXZlbnQgfSBmcm9tICcuLi8uLi9zcmMvc2hhcmVkL3R5cGVzJzsKCmRlc2NyaWJlKCdlcnJvciBjb3JyZWxhdGlvbicsICgpID0+IHsKICBpdCgncmV0dXJucyBvbmx5IHJlY2VudCBwcmVjZWRpbmcgZXZlbnRzIGZvciBlYWNoIGVycm9yJywgKCkgPT4gewogICAgY29uc3QgZXZlbnRzID0gWzEwMDAsIDQwMDAsIDIwMDAwXS5tYXAoKHRpbWVzdGFtcCkgPT4gKHsgdHlwZTogMywgdGltZXN0YW1wLCBkYXRhOiB7fSB9KSBhcyB1bmtub3duIGFzIGV2ZW50V2l0aFRpbWUpOwogICAgZXZlbnRzLnB1c2goeyB0eXBlOiA1LCB0aW1lc3RhbXA6IDUwMDAsIGRhdGE6IHsgdGFnOiAncmVwbGF5cm9vbTplcnJvcicsIHBheWxvYWQ6IHsgbWVzc2FnZTogJ2Jyb2tlbicgfSB9IH0gYXMgdW5rbm93biBhcyBldmVudFdpdGhUaW1lKTsKICAgIGNvbnN0IHJlc3VsdCA9IGNvcnJlbGF0ZUVycm9ycyhldmVudHMsIDUwMDApOwogICAgZXhwZWN0KHJlc3VsdCkudG9IYXZlTGVuZ3RoKDEpOwogICAgZXhwZWN0KHJlc3VsdFswXT8ubmVhcmJ5Lm1hcCgoZXZlbnQpID0+IGV2ZW50LnRpbWVzdGFtcCkpLnRvRXF1YWwoWzEwMDAsIDQwMDBdKTsKICB9KTsKfSk7CgpkZXNjcmliZSgnYnVnIHJlcG9ydCBleHBvcnQnLCAoKSA9PiB7CiAgaXQoJ2V4cG9ydHMgbWV0YWRhdGEgYW5kIGFjdHVhbCBldmVudHMgd2l0aG91dCBzZXJpYWxpemluZyB0YWIgaWRlbnRpZmllcnMnLCAoKSA9PiB7CiAgICBjb25zdCBzZXNzaW9uOiBTZXNzaW9uUmVjb3JkID0geyBpZDogJ2xvY2FsLWlkJywgdGFiSWQ6IDUyLCBzdGFydGVkQXQ6IDEwMDAsIGVuZGVkQXQ6IDIwMDAsIG9yaWdpbjogJ2h0dHBzOi8vZXhhbXBsZS50ZXN0JywgdXJsOiAnaHR0cHM6Ly9leGFtcGxlLnRlc3QvZm9ybScsIHN0YXR1czogJ2NvbXBsZXRlJywgZXZlbnRDb3VudDogMSwgZXJyb3JDb3VudDogMCwgdmVyc2lvbjogJzAuMS4wJyB9OwogICAgY29uc3Qgcm93czogU3RvcmVkRXZlbnRbXSA9IFt7IHNlc3Npb25JZDogc2Vzc2lvbi5pZCwgaW5kZXg6IDAsIHRpbWU6IDExMDAsIGV2ZW50OiB7IHR5cGU6IDIsIHRpbWVzdGFtcDogMTEwMCwgZGF0YToge30gfSBhcyBldmVudFdpdGhUaW1lIH1dOwogICAgY29uc3QgcmVwb3J0ID0gY3JlYXRlQnVnUmVwb3J0KHNlc3Npb24sIHJvd3MpOwogICAgZXhwZWN0KHJlcG9ydC5ldmVudHMpLnRvSGF2ZUxlbmd0aCgxKTsKICAgIGV4cGVjdChKU09OLnN0cmluZ2lmeShyZXBvcnQpKS5ub3QudG9Db250YWluKCd0YWJJZCcpOwogICAgZXhwZWN0KHJlcG9ydC5zZXNzaW9uLm9yaWdpbikudG9CZShzZXNzaW9uLm9yaWdpbik7CiAgfSk7Cn0pOwoKZGVzY3JpYmUoJ3Nlc3Npb24gcmVjb3JkaW5nIGV4cG9ydCcsICgpID0+IHsKICBpdCgnY3JlYXRlcyBhIHJldmlld2FibGUgcG9ydGFibGUgZXhwb3J0IGFuZCByZW1vdmVzIHNjcmlwdCBub2RlcycsICgpID0+IHsKICAgIGNvbnN0IHNlc3Npb24gPSB7IGlkOiAnc2Vzc2lvbi0xJywgdGFiSWQ6IDcsIHN0YXJ0ZWRBdDogMTAwMCwgZW5kZWRBdDogMjUwMCwgb3JpZ2luOiAnaHR0cHM6Ly9leGFtcGxlLmNvbScsIHVybDogJ2h0dHBzOi8vZXhhbXBsZS5jb20vcGF0aCcsIHN0YXR1czogJ2NvbXBsZXRlJyBhcyBjb25zdCwgZXZlbnRDb3VudDogMSwgZXJyb3JDb3VudDogMCwgdmVyc2lvbjogJzAuMS4wJyB9OwogICAgY29uc3QgZXZlbnQgPSB7IHR5cGU6IDIsIHRpbWVzdGFtcDogMTAwMCwgZGF0YTogeyBub2RlOiB7IHRhZ05hbWU6ICdzY3JpcHQnLCB0ZXh0Q29udGVudDogJ2FsZXJ0KDEpJyB9IH0gfSBhcyBuZXZlcjsKICAgIGNvbnN0IGV4cG9ydGVkID0gY3JlYXRlU2Vzc2lvbkV4cG9ydChzZXNzaW9uLCBbeyBzZXNzaW9uSWQ6IHNlc3Npb24uaWQsIGluZGV4OiAwLCB0aW1lOiAxMDAwLCBldmVudCB9XSk7CiAgICBleHBlY3QoZXhwb3J0ZWQuZm9ybWF0KS50b0JlKCdyZXBsYXlyb29tLXNlc3Npb24nKTsKICAgIGV4cGVjdChleHBvcnRlZC5zZXNzaW9uLmR1cmF0aW9uTXMpLnRvQmUoMTUwMCk7CiAgICBleHBlY3QoSlNPTi5zdHJpbmdpZnkoZXhwb3J0ZWQpKS5ub3QudG9Db250YWluKCdhbGVydCgxKScpOwogICAgZXhwZWN0KGV4cG9ydGVkLnByaXZhY3kud2FybmluZykudG9Db250YWluKCdwcml2YXRlIGluZm9ybWF0aW9uJyk7CiAgfSk7Cn0pOwoKZGVzY3JpYmUoJ2V4dGVuc2lvbiBtZXNzYWdlIHZhbGlkYXRpb24nLCAoKSA9PiB7CiAgaXQoJ3JlamVjdHMgbWFsZm9ybWVkIHJlY29yZGluZyBjb21tYW5kcyBhbmQgb3ZlcnNpemVkIGV2ZW50IGJhdGNoZXMnLCAoKSA9PiB7CiAgICBleHBlY3QoaXNBcHBNZXNzYWdlKHsgdHlwZTogJ1NUQVJUX1JFQ09SRElORycsIHRhYklkOiAtMSwgdXJsOiAnZmlsZTovLy9wcml2YXRlJyB9KSkudG9CZShmYWxzZSk7CiAgICBleHBlY3QoaXNBcHBNZXNzYWdlKHsgdHlwZTogJ0RFTEVURV9TRVNTSU9OJywgc2Vzc2lvbklkOiAnJyB9KSkudG9CZShmYWxzZSk7CiAgICBleHBlY3QoaXNBcHBNZXNzYWdlKHsgdHlwZTogJ1JFQ09SRElOR19FVkVOVCcsIHNlc3Npb25JZDogJ3MnLCBldmVudHM6IFt7IHR5cGU6IDIsIHRpbWVzdGFtcDogTnVtYmVyLk5hTiB9XSB9KSkudG9CZShmYWxzZSk7CiAgfSk7Cn0pOwoKZGVzY3JpYmUoJ3NhZmUgcmVwbGF5IGlucHV0JywgKCkgPT4gewogIGl0KCdyZW1vdmVzIGNhcHR1cmVkIHNjcmlwdCBub2RlcyBiZWZvcmUgcGFzc2luZyBldmVudHMgdG8gcnJ3ZWInLCAoKSA9PiB7CiAgICBjb25zdCBldmVudCA9IHsgdHlwZTogMiwgdGltZXN0YW1wOiAxLCBkYXRhOiB7IG5vZGU6IHsgdHlwZTogMCwgY2hpbGROb2RlczogW3sgdHlwZTogMiwgdGFnTmFtZTogJ2h0bWwnLCBjaGlsZE5vZGVzOiBbeyB0eXBlOiAyLCB0YWdOYW1lOiAnc2NyaXB0JywgYXR0cmlidXRlczogeyBzcmM6ICdodHRwczovL2V4YW1wbGUudGVzdC9hcHAuanMnIH0gfSwgeyB0eXBlOiAyLCB0YWdOYW1lOiAnaWZyYW1lJywgYXR0cmlidXRlczogeyBzcmNkb2M6ICc8c2NyaXB0PnVuc2FmZSgpPC9zY3JpcHQ+JyB9LCBjaGlsZE5vZGVzOiBbXSB9LCB7IHR5cGU6IDIsIHRhZ05hbWU6ICdpbWcnLCBhdHRyaWJ1dGVzOiB7IHNyYzogJ2Jsb2I6aHR0cHM6Ly95b3V0dWJlLmNvbS9jYXB0dXJlZCcsIHNyY3NldDogJ2Jsb2I6aHR0cHM6Ly95b3V0dWJlLmNvbS9jYXB0dXJlZCAyeCcsIGNyb3Nzb3JpZ2luOiAnYW5vbnltb3VzJywgYWx0OiAnYXZhdGFyJyB9LCBjaGlsZE5vZGVzOiBbXSB9LCB7IHR5cGU6IDIsIHRhZ05hbWU6ICdpbWcnLCBhdHRyaWJ1dGVzOiB7IHNyYzogJ2h0dHBzOi8vZXhhbXBsZS50ZXN0L2F2YXRhci5wbmcnLCBhbHQ6ICdwcm9maWxlJyB9LCBjaGlsZE5vZGVzOiBbXSB9LCB7IHR5cGU6IDIsIHRhZ05hbWU6ICdtYWluJywgY2hpbGROb2RlczogW10gfV0gfV0gfSB9IH0gYXMgdW5rbm93biBhcyBldmVudFdpdGhUaW1lOwogICAgY29uc3QgW3NhZmVdID0gc2FuaXRpemVSZXBsYXlFdmVudHMoW2V2ZW50XSk7CiAgICBleHBlY3QoSlNPTi5zdHJpbmdpZnkoc2FmZSkpLm5vdC50b0NvbnRhaW4oJ3NjcmlwdCcpOwogICAgZXhwZWN0KEpTT04uc3RyaW5naWZ5KHNhZmUpKS5ub3QudG9Db250YWluKCdzcmNkb2MnKTsKICAgIGV4cGVjdChKU09OLnN0cmluZ2lmeShzYWZlKSkubm90LnRvQ29udGFpbignYmxvYjonKTsKICAgIGV4cGVjdChKU09OLnN0cmluZ2lmeShzYWZlKSkubm90LnRvQ29udGFpbignY3Jvc3NvcmlnaW4nKTsKICAgIGV4cGVjdChKU09OLnN0cmluZ2lmeShzYWZlKSkudG9Db250YWluKCdodHRwczovL2V4YW1wbGUudGVzdC9hdmF0YXIucG5nJyk7CiAgICBleHBlY3QoSlNPTi5zdHJpbmdpZnkoc2FmZSkpLnRvQ29udGFpbignbWFpbicpOwogICAgZXhwZWN0KEpTT04uc3RyaW5naWZ5KGV2ZW50KSkudG9Db250YWluKCdzY3JpcHQnKTsKICB9KTsKfSk7Cg==
+import { describe, expect, it } from 'vitest';
+import type { eventWithTime } from 'rrweb';
+import { correlateErrors } from '../../src/recording/correlation';
+import { createBugReport, createSessionExport } from '../../src/recording/report';
+import { isAppMessage } from '../../src/shared/messaging';
+import { sanitizeReplayEvents } from '../../src/recording/sanitize-replay';
+import type { SessionRecord, StoredEvent } from '../../src/shared/types';
+
+describe('error correlation', () => {
+  it('returns only recent preceding events for each error', () => {
+    const events = [1000, 4000, 20000].map((timestamp) => ({ type: 3, timestamp, data: {} }) as unknown as eventWithTime);
+    events.push({ type: 5, timestamp: 5000, data: { tag: 'replayroom:error', payload: { message: 'broken' } } } as unknown as eventWithTime);
+    const result = correlateErrors(events, 5000);
+    expect(result).toHaveLength(1);
+    expect(result[0]?.nearby.map((event) => event.timestamp)).toEqual([1000, 4000]);
+  });
+});
+
+describe('bug report export', () => {
+  it('exports metadata and actual events without serializing tab identifiers', () => {
+    const session: SessionRecord = { id: 'local-id', tabId: 52, startedAt: 1000, endedAt: 2000, origin: 'https://example.test', url: 'https://example.test/form', status: 'complete', eventCount: 1, errorCount: 0, version: '0.1.0' };
+    const rows: StoredEvent[] = [{ sessionId: session.id, index: 0, time: 1100, event: { type: 2, timestamp: 1100, data: {} } as eventWithTime }];
+    const report = createBugReport(session, rows);
+    expect(report.events).toHaveLength(1);
+    expect(JSON.stringify(report)).not.toContain('tabId');
+    expect(report.session.origin).toBe(session.origin);
+  });
+});
+
+describe('session recording export', () => {
+  it('creates a reviewable portable export and removes script nodes', () => {
+    const session = { id: 'session-1', tabId: 7, startedAt: 1000, endedAt: 2500, origin: 'https://example.com', url: 'https://example.com/path', status: 'complete' as const, eventCount: 1, errorCount: 0, version: '0.1.0' };
+    const event = { type: 2, timestamp: 1000, data: { node: { tagName: 'script', textContent: 'alert(1)' } } } as never;
+    const exported = createSessionExport(session, [{ sessionId: session.id, index: 0, time: 1000, event }]);
+    expect(exported.format).toBe('replayroom-session');
+    expect(exported.session.durationMs).toBe(1500);
+    expect(JSON.stringify(exported)).not.toContain('alert(1)');
+    expect(exported.privacy.warning).toContain('private information');
+  });
+});
+
+describe('extension message validation', () => {
+  it('rejects malformed recording commands and oversized event batches', () => {
+    expect(isAppMessage({ type: 'START_RECORDING', tabId: -1, url: 'file:///private' })).toBe(false);
+    expect(isAppMessage({ type: 'DELETE_SESSION', sessionId: '' })).toBe(false);
+    expect(isAppMessage({ type: 'RECORDING_EVENT', sessionId: 's', events: [{ type: 2, timestamp: Number.NaN }] })).toBe(false);
+  });
+});
+
+describe('safe replay input', () => {
+  it('removes captured script nodes before passing events to rrweb', () => {
+    const event = { type: 2, timestamp: 1, data: { node: { type: 0, childNodes: [{ type: 2, tagName: 'html', childNodes: [{ type: 2, tagName: 'script', attributes: { src: 'https://example.test/app.js' } }, { type: 2, tagName: 'iframe', attributes: { srcdoc: '<script>unsafe()</script>' }, childNodes: [] }, { type: 2, tagName: 'img', attributes: { src: 'blob:https://youtube.com/captured', srcset: 'blob:https://youtube.com/captured 2x', crossorigin: 'anonymous', alt: 'avatar' }, childNodes: [] }, { type: 2, tagName: 'img', attributes: { src: 'https://example.test/avatar.png', alt: 'profile' }, childNodes: [] }, { type: 2, tagName: 'main', childNodes: [] }] }] } } } as unknown as eventWithTime;
+    const [safe] = sanitizeReplayEvents([event]);
+    expect(JSON.stringify(safe)).not.toContain('script');
+    expect(JSON.stringify(safe)).not.toContain('srcdoc');
+    expect(JSON.stringify(safe)).not.toContain('blob:');
+    expect(JSON.stringify(safe)).not.toContain('crossorigin');
+    expect(JSON.stringify(safe)).toContain('https://example.test/avatar.png');
+    expect(JSON.stringify(safe)).toContain('main');
+    expect(JSON.stringify(event)).toContain('script');
+  });
+});
